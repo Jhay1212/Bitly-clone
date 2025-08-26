@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     # Local
     "accounts",
     "pages",
+    "links",
 ]
 
 # https://docs.djangoproject.com/en/dev/ref/settings/#middleware
